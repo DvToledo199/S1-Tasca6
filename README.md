@@ -152,3 +152,70 @@ This separation keeps the code clear and focused on the learning objective.
 - The generic behavior is limited to the method, not the class.
 - The exercise focuses on flexibility and type safety provided by generic methods.
 - Output formatting is not relevant for this exercise; correct compilation and execution are the primary goals.
+
+## Level 2 – Exercise 1
+
+---
+
+## Original Statement (Catalan)
+
+Modifica l’exercici anterior per fer que un dels arguments del mètode genèric no sigui genèric, sinó d’un tipus fix, com ara `String`.  
+Els altres dos arguments han de continuar sent genèrics.
+
+---
+
+## Description
+
+This exercise refines the use of Java generics by introducing a **partially generic method**.
+
+The generic method is modified so that one of its parameters has a fixed type (`String`), while the other two parameters remain generic. This demonstrates that generic methods do not need to be fully generic and can combine fixed and flexible types within the same method signature.
+
+The method prints all received arguments to the console, preserving the order defined in its declaration.
+
+---
+
+## Project Structure
+
+- `Person` → Regular class representing a person with name, surname, and age attributes.
+- `GenericMethods` → Contains a partially generic method combining a fixed type and generic parameters.
+- `Main` → Entry point of the application. Demonstrates correct usage of the partially generic method.
+
+This structure keeps responsibilities clearly separated and focused on the learning objective.
+
+---
+
+## Technologies Used
+
+- Java
+- IntelliJ IDEA
+
+---
+
+## Features
+
+- Partially generic method implementation
+- Combination of fixed and generic parameter types
+- Automatic type inference for generic parameters
+- Support for primitive values through autoboxing
+- Console output of all method arguments
+- Readable object output using overridden `toString()`
+
+---
+
+## Good Practices Applied
+
+- Clear separation of concerns
+- Proper use of generics without overcomplicating the design
+- Encapsulation of class attributes
+- Descriptive class and method naming
+- Clean and readable code
+- Consistent use of English naming conventions
+
+---
+
+## Notes
+
+- Only the method is partially generic; the class itself is not generic.
+- The order of parameters in the method call must match the method signature.
+- The `toString()` method in `Person` improves output readability but is not required for correctness.
+- This exercise prepares the ground for introducing generic varargs in the next exercise.
