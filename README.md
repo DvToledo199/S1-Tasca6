@@ -219,3 +219,82 @@ This structure keeps responsibilities clearly separated and focused on the learn
 - The order of parameters in the method call must match the method signature.
 - The `toString()` method in `Person` improves output readability but is not required for correctness.
 - This exercise prepares the ground for introducing generic varargs in the next exercise.
+
+## Level 2 – Exercise 2
+
+---
+
+## Original Statement (Catalan)
+
+Adapta l’exercici anterior per fer que el mètode accepti un nombre variable
+d’arguments genèrics (varargs).  
+El nom del mètode pot ser `printAll()`.
+
+**Important**
+
+Recorda que l’ús de varargs amb genèrics pot generar advertències en compilació
+(*unchecked warnings*). Informa’t sobre com afecta això a la seguretat de tipus.
+
+---
+
+## Description
+
+This exercise extends the previous one by introducing **generic varargs**.
+
+The generic method is adapted to accept a variable number of arguments of a
+generic type using varargs. This allows the same method to handle one or many
+parameters without changing its signature.
+
+Inside the method, all received elements are iterated and printed one by one,
+demonstrating how varargs are internally treated as an array.
+
+The exercise also highlights that combining generics with varargs may produce
+compiler warnings due to type erasure, which is a known limitation of Java.
+
+---
+
+## Project Structure
+
+- `Person` → Regular class representing a person, with an overridden `toString()`.
+- `GenericMethods` → Contains the generic varargs method `printAll()`.
+- `Main` → Entry point of the application. Demonstrates calling the method with
+  multiple arguments of different types.
+
+---
+
+## Technologies Used
+
+- Java
+- IntelliJ IDEA
+
+---
+
+## Features
+
+- Generic method with varargs support
+- Accepts any number of generic arguments
+- Iterates and prints all received elements
+- Automatic type inference
+- Support for mixed types in a single method call
+- Improved output readability via `toString()`
+
+---
+
+## Good Practices Applied
+
+- Proper use of generics and varargs
+- Clear distinction between single elements and collections
+- Use of enhanced for-loop (`for-each`)
+- Clean and readable code
+- Consistent English naming conventions
+- No unnecessary casting or type checks
+
+---
+
+## Notes
+
+- The compiler may display unchecked warnings due to the combination of
+  generics and varargs.
+- These warnings are expected and do not affect the correctness of the program.
+- The exercise focuses on understanding flexibility and limitations of
+  generic varargs in Java.
