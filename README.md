@@ -1,11 +1,5 @@
 # Sprint 1 – Task 6 (Generics)
 
-## General Requirements
-
-This task focuses on understanding Java Generics through simple and progressive exercises.
-All code is written in Java and executed directly from the IDE.
-No command-line execution or external configuration is required.
-
 ---
 
 ## Level 1 – Exercise 1
@@ -22,19 +16,6 @@ Crea una classe anomenada `NoGenericMethods` que emmagatzemi tres arguments del 
 Comprova que pots passar els arguments en qualsevol ordre al constructor.
 
 Aquest exercici serveix per comparar després el comportament amb una versió genèrica.
-
----
-
-## Description
-
-This exercise introduces a non-generic class that stores three values of the same type.
-
-The class does not use Java Generics and relies on a fixed data type.  
-The purpose of the exercise is to demonstrate that, without generics or additional validation, Java only enforces type consistency but not semantic meaning.
-
-By creating multiple objects and passing constructor arguments in different orders, it becomes evident that Java does not prevent logically incorrect value assignments as long as the types match.
-
-This exercise serves as a baseline for later comparison with a generic implementation.
 
 ---
 
@@ -76,7 +57,6 @@ The structure is intentionally simple to focus exclusively on constructor behavi
 
 ## Notes
 
-- This exercise is intentionally simple and limited.
 - No generics are used by design.
 - Logical correctness of constructor arguments is not enforced.
 - The goal is to highlight the limitations of non-generic implementations before introducing Generics in subsequent exercises.
@@ -93,18 +73,6 @@ Després, crea una classe anomenada `GenericMethods` amb un mètode genèric ano
 Al `main()` de la classe principal, crida aquest mètode amb diferents tipus de paràmetres (per exemple: un objecte `Person`, un `String` i un valor numèric primitiu).
 
 Amb aquest exercici verificaràs que els mètodes genèrics poden acceptar qualsevol combinació de tipus i en qualsevol ordre.
-
----
-
-## Description
-
-This exercise introduces **generic methods** in Java.
-
-A generic method named `printElements()` is implemented to accept three parameters of a generic type and print them to the console. The method is capable of handling different data types without requiring method overloading or casting.
-
-A `Person` class is created as a regular, non-generic class and is used as one of the arguments passed to the generic method, together with a `String` and a primitive numeric value.
-
-The purpose of this exercise is to demonstrate that generic methods can accept **any combination of types** and that Java automatically infers the appropriate type at compile time.
 
 ---
 
@@ -161,16 +129,6 @@ This separation keeps the code clear and focused on the learning objective.
 
 Modifica l’exercici anterior per fer que un dels arguments del mètode genèric no sigui genèric, sinó d’un tipus fix, com ara `String`.  
 Els altres dos arguments han de continuar sent genèrics.
-
----
-
-## Description
-
-This exercise refines the use of Java generics by introducing a **partially generic method**.
-
-The generic method is modified so that one of its parameters has a fixed type (`String`), while the other two parameters remain generic. This demonstrates that generic methods do not need to be fully generic and can combine fixed and flexible types within the same method signature.
-
-The method prints all received arguments to the console, preserving the order defined in its declaration.
 
 ---
 
@@ -234,22 +192,6 @@ El nom del mètode pot ser `printAll()`.
 
 Recorda que l’ús de varargs amb genèrics pot generar advertències en compilació
 (*unchecked warnings*). Informa’t sobre com afecta això a la seguretat de tipus.
-
----
-
-## Description
-
-This exercise extends the previous one by introducing **generic varargs**.
-
-The generic method is adapted to accept a variable number of arguments of a
-generic type using varargs. This allows the same method to handle one or many
-parameters without changing its signature.
-
-Inside the method, all received elements are iterated and printed one by one,
-demonstrating how varargs are internally treated as an array.
-
-The exercise also highlights that combining generics with varargs may produce
-compiler warnings due to type erasure, which is a known limitation of Java.
 
 ---
 
